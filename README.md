@@ -2,7 +2,6 @@
 
 **LibrEd** is a purely local, containerized, and agent-driven platform for exam preparation. It combines a modern React frontend with an autonomous backend pipeline that scrapes, classifies, and generates study materials from raw syllabus PDFs and local LLMs.
 
-Live: https://dontcompete.vercel.app
 
 ## Core Philosophy & Features
 
