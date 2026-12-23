@@ -13,15 +13,15 @@
     "check": "biome check"
   },
   "dependencies": {
-    "@serwist/vite": "^9.0.11",
+    "@serwist/vite": "^9.6.0",
     "@serwist/window": "^9.0.11",
     "@tailwindcss/vite": "^4.0.6",
     "@tanstack/react-devtools": "^0.7.0",
     "@tanstack/react-router": "^1.132.0",
     "@tanstack/react-router-devtools": "^1.132.0",
     "@tanstack/react-router-ssr-query": "^1.131.7",
-    "@tanstack/react-start": "^1.132.0",
-    "@tanstack/router-plugin": "^1.132.0",
+    "@tanstack/react-start": "^1.170.1",
+    "@tanstack/router-plugin": "^1.170.1",
     "katex": "^0.16.27",
     "lucide-react": "^0.561.0",
     "mermaid": "^11.12.2",
