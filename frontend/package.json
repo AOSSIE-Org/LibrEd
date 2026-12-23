@@ -13,7 +13,7 @@
     "check": "biome check"
   },
   "dependencies": {
-    "@serwist/vite": "^9.0.11",
+    "@serwist/vite": "^9.6.0",
     "@serwist/window": "^9.0.11",
     "@tailwindcss/vite": "^4.0.6",
     "@tanstack/react-devtools": "^0.7.0",
